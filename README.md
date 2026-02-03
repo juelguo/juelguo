@@ -1,16 +1,23 @@
-## Hi there 👋
+## 👋 Hi, I'm Alex (Jueliang)
 
-<!--
-**juelguo/juelguo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded software engineer**
 
-Here are some ideas to get you started:
+I’m an embedded software engineer and M.S. candidate in Computer Systems & Cybersecurity at Chalmers. I build secure, Linux‑based embedded systems and shipped large‑scale communication devices at TP‑Link.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently interested in **real-time system**, **network communication** and **secure embedded system development**. 
+
+**Status**: M.S. student • 2+ years embedded engineer • seeking internships and full‑time roles
+
+**Availability**: Open to internships (2026) and full‑time roles • Location: Sweden • Remote/On‑site: Both
+
+## What I work with
+- **Langguages**: C, C++, Python, GO, Bash
+- **Linux**: Device tree, sysfs, systemd, cross-compilation
+- **Protocols**: I2C, SPI, CAN, TCP/IP
+- **Tools**: Git, CMake, GCC, GDB, Wireshark
+- **Platforms**: ARM Cortex-M, ARMv7, ARMv8
+
+
+## Contact
+- Email: juelguo@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jueliang-guo/
