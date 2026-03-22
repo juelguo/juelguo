@@ -1,8 +1,8 @@
-## 👋 Hi, I'm Alex (Jueliang)
+## 👋 Hi, I'm Jueliang
 
 **Embedded software engineer**
 
-I’m an embedded software engineer and M.S. candidate in Computer Systems & Cybersecurity at Chalmers. I build secure, Linux‑based embedded systems and shipped large‑scale communication devices at TP‑Link.
+I’m an embedded software engineer and M.S. candidate in Computer Systems & Cybersecurity at Chalmers. 
 
 Currently interested in **real-time system**, **network communication** and **secure embedded system development**. 
 
@@ -14,9 +14,8 @@ Currently interested in **real-time system**, **network communication** and **se
 - **Langguages**: C, C++, Python, GO, Bash
 - **Linux**: Device tree, sysfs, systemd, cross-compilation
 - **Protocols**: I2C, SPI, CAN, TCP/IP
-- **Tools**: Git, CMake, GCC, GDB, Wireshark
+- **Tools**: Git, CMake, GCC, GDB, Wireshark, Keil
 - **Platforms**: ARM Cortex-M, ARMv7, ARMv8
-
 
 ## Contact
 - Email: juelguo@gmail.com
